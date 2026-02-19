@@ -1,0 +1,397 @@
+.product-form {
+    padding: 60px 0;
+}
+
+.form-wrapper {
+    max-width: 600px;
+    margin: auto;
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.form-wrapper h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.form-group input[type="file"] {
+    padding: 5px;
+}
+
+button.btn {
+    width: 100%;
+    padding: 12px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button.btn:hover {
+    background: #333;
+}
+.slider-image img{
+    width: 100% !important;
+}
+/* PRODUCT CARD DESIGN */
+
+.product-item {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Hover lift effect */
+.product-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.product-img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;   /* CHANGE THIS */
+    background: #f8f8f8;   /* optional nice background */
+}
+
+/* Image zoom on hover */
+.product-item:hover .product-image img {
+    transform: scale(1.08);
+}
+
+/* Product info section */
+.product-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.product-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #222;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+    transition: color 0.3s ease;
+}
+
+/* Title hover color */
+.product-title:hover {
+    color: #e63946;
+}
+
+.new-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #e63946;
+}
+.product-list{
+    padding: 70px !important;
+}
+/* BLOG / PRODUCT CARD SECTION */
+.blogs {
+    padding: 80px 0;
+    background: #f8f8f8;
+}
+
+.blog-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    list-style: none;
+    padding: 0;
+}
+
+/* CARD DESIGN */
+.blog-item {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+/* HOVER EFFECT */
+.blog-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+/* IMAGE FIX */
+.blog-image {
+    display: block;
+    overflow: hidden;
+}
+
+.blog-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* ZOOM EFFECT */
+.blog-item:hover .blog-image img {
+    transform: scale(1.1);
+}
+
+/* CONTENT AREA */
+.blog-info {
+    padding: 25px;
+    text-align: center;
+}
+
+.blog-info-top span {
+    font-size: 14px;
+    color: #999;
+    letter-spacing: 1px;
+}
+
+.blog-info-center a {
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 15px 0;
+    color: #111;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.blog-info-center a:hover {
+    color: #d62828;
+}
+
+.blog-info-bottom a {
+    display: inline-block;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #111;
+    padding-bottom: 3px;
+    color: #111;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.blog-info-bottom a:hover {
+    color: #d62828;
+    border-color: #d62828;
+}
+.footer_contact{
+    background-color: #111;
+    padding: 30px;
+    color: white;
+}
+.footer_contact a{
+    color: #ddd;
+}
+/* =======================
+   SLIDER DESIGN
+========================== */
+
+.slider {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+}
+
+/* Slide Item */
+.slider-item {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  display: none;
+}
+
+.slider-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Dark Overlay */
+.slider-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+/* Fade animation */
+.fade {
+  animation: fadeEffect 1s ease-in-out;
+}
+
+@keyframes fadeEffect {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+/* =======================
+   NAVIGATION BUTTONS
+========================== */
+
+.slider-buttons {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  padding: 0 30px;
+  z-index: 5;
+}
+
+.slider-buttons button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.slider-buttons button:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* =======================
+   DOTS
+========================== */
+
+.slider-dots {
+  position: absolute;
+  bottom: 30px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  z-index: 5;
+}
+
+.slider-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.slider-dot.active,
+.slider-dot:hover {
+  background: #fff;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.admin-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+input[type="text"],
+input[type="number"],
+textarea,
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.preview-img {
+    margin-top: 15px;
+    border-radius: 8px;
+    max-width: 250px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.success-msg {
+    background: #e6ffed;
+    color: #1a7f37;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 40px 0;
+}
